@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LoteSeguro V2</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f5f4;color:#18372e}
+header{background:#104c3d;color:white;padding:24px}
+header h1{margin:0;font-size:26px}
+header p{margin:8px 0 0;color:#c1ded5}
+nav{display:flex;gap:12px;padding:18px 24px;background:white;flex-wrap:wrap}
+nav button{background:#e3f1eb;color:#104c3d;border:0;border-radius:8px;padding:12px 18px;cursor:pointer}
+main{max-width:1300px;margin:auto;padding:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.card{background:white;border-radius:14px;padding:22px;border:1px solid #dce8e2}
+.card h3{font-size:14px;color:#61776e}
+.number{font-size:32px;font-weight:bold}
+.panel{margin-top:24px;background:white;border-radius:14px;padding:24px;border:1px solid #dce8e2}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{text-align:left;padding:14px;border-bottom:1px solid #e4ebe7}
+th{background:#edf5f1}
+.table-wrap{overflow:auto}
+input,select{padding:12px;border:1px solid #cedbd4;border-radius:8px;max-width:100%}
+footer{text-align:center;padding:24px;color:#73847c;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>LoteSeguro V2</h1>
+<p>Sistema de gestión farmacéutica</p>
+</header>
+<nav>
+<button>Panel de control</button>
+<button>Registrar lote</button>
+<button>Inventario</button>
+<button>Alertas</button>
+<button>Laboratorios</button>
+<button>Canjes</button>
+<button>Reportes</button>
+</nav>
+<main>
+<h2>Panel de control</h2>
+<p>Control de inventario, vencimientos y riesgos económicos.</p>
+<div class="grid">
+<div class="card">
+<h3>Lotes en inventario</h3>
+<div class="number">—</div>
+</div>
+<div class="card">
+<h3>Próximos al límite de canje</h3>
+<div class="number" style="color:#c58b19">—</div>
+</div>
+<div class="card">
+<h3>Lotes vencidos</h3>
+<div class="number" style="color:#c03939">—</div>
+</div>
+<div class="card">
+<h3>Valor económico en riesgo</h3>
+<div class="number">S/ —</div>
+</div>
+</div>
+<div class="panel">
+<h2>Inventario farmacéutico</h2>
+<input placeholder="Buscar medicamento o lote" disabled>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Medicamento</th>
+<th>Lote</th>
+<th>Laboratorio</th>
+<th>Vencimiento</th>
+<th>Stock</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="6">Pendiente de conexión con Supabase.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+<footer>LoteSeguro V2 | Laboratorio Digital II | Proyecto académico</footer>
+</body>
+</html>
