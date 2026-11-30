@@ -1,91 +1,30 @@
-
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LoteSeguro V2</title>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LoteSeguro V2</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f1f5f4;color:#18372e}
-header{background:#104c3d;color:white;padding:24px}
-header h1{margin:0;font-size:26px}
-header p{margin:8px 0 0;color:#c1ded5}
-nav{display:flex;gap:12px;padding:18px 24px;background:white;flex-wrap:wrap}
-nav button{background:#e3f1eb;color:#104c3d;border:0;border-radius:8px;padding:12px 18px;cursor:pointer}
-main{max-width:1300px;margin:auto;padding:24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
-.card{background:white;border-radius:14px;padding:22px;border:1px solid #dce8e2}
-.card h3{font-size:14px;color:#61776e}
-.number{font-size:32px;font-weight:bold}
-.panel{margin-top:24px;background:white;border-radius:14px;padding:24px;border:1px solid #dce8e2}
-table{width:100%;border-collapse:collapse;min-width:650px}
-th,td{text-align:left;padding:14px;border-bottom:1px solid #e4ebe7}
-th{background:#edf5f1}
-.table-wrap{overflow:auto}
-input,select{padding:12px;border:1px solid #cedbd4;border-radius:8px;max-width:100%}
-footer{text-align:center;padding:24px;color:#73847c;font-size:13px}
-</style>
-</head>
-<body>
-<header>
-<h1>LoteSeguro V2</h1>
-<p>Sistema de gestión farmacéutica</p>
-</header>
-<nav>
-<button>Panel de control</button>
-<button>Registrar lote</button>
-<button>Inventario</button>
-<button>Alertas</button>
-<button>Laboratorios</button>
-<button>Canjes</button>
-<button>Reportes</button>
-</nav>
-<main>
-<h2>Panel de control</h2>
-<p>Control de inventario, vencimientos y riesgos económicos.</p>
-<div class="grid">
-<div class="card">
-<h3>Lotes en inventario</h3>
-<div class="number">—</div>
-</div>
-<div class="card">
-<h3>Próximos al límite de canje</h3>
-<div class="number" style="color:#c58b19">—</div>
-</div>
-<div class="card">
-<h3>Lotes vencidos</h3>
-<div class="number" style="color:#c03939">—</div>
-</div>
-<div class="card">
-<h3>Valor económico en riesgo</h3>
-<div class="number">S/ —</div>
-</div>
-</div>
-<div class="panel">
-<h2>Inventario farmacéutico</h2>
-<input placeholder="Buscar medicamento o lote" disabled>
-<div class="table-wrap">
-<table>
-<thead>
-<tr>
-<th>Medicamento</th>
-<th>Lote</th>
-<th>Laboratorio</th>
-<th>Vencimiento</th>
-<th>Stock</th>
-<th>Estado</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="6">Pendiente de conexión con Supabase.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</main>
-<footer>LoteSeguro V2 | Laboratorio Digital II | Proyecto académico</footer>
-</body>
-</html>
+:root{font-family:system-ui,Arial,sans-serif;color:#18332b;background:#f1f5f3;line-height:1.5;--green:#145643;--border:#dce7e2}*{box-sizing:border-box}body{margin:0}header{background:var(--green);color:white;padding:20px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}h1{font-size:24px;margin:0}h2{font-size:21px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}p{margin:6px 0 14px}.muted{color:#526b61;font-size:13px}header small{color:#d2e9df}main{max-width:1240px;margin:auto;padding:24px 16px}.panel,.metric{background:white;border:1px solid var(--border);border-radius:12px;padding:20px}.panel{margin-bottom:18px}.login{max-width:440px;margin:45px auto}.fields,.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.metrics{margin:16px 0}.metric{padding:16px}.metric strong{font-size:29px;display:block;margin:6px 0}.metric small{display:block;color:#526b61}.metric .bad{color:#a32828}.metric .good{color:#146849}label{display:block;font-weight:600;font-size:13px}input,select,button{font:inherit;border:1px solid #bbcfc5;border-radius:7px;padding:10px 12px}input,select{display:block;width:100%;margin-top:5px;background:white;color:#18332b}button{background:var(--green);color:white;border-color:var(--green);font-weight:600;cursor:pointer}button:disabled{opacity:.6;cursor:wait}button.secondary{background:white;color:var(--green);border-color:#c4d9cf}header button{background:transparent;border-color:#a1c8b7}.toolbar{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.toolbar label{min-width:180px}.toolbar>*{flex:0 1 auto}.toolbar p{margin:0}.message{white-space:pre-wrap;margin:12px 0 0;font-size:14px}.error{color:#a32828}.ok{color:#146849}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:680px;font-size:13px}th,td{padding:10px;text-align:left;border-bottom:1px solid #e3ebe7}th{background:#eaf3ee;white-space:nowrap}.state{display:inline-block;border-radius:5px;padding:3px 7px;font-size:12px;white-space:nowrap;background:#e3f1e8;color:#17553e}.risk{background:#fff0cc;color:#8c5800}.late,.expired{background:#fce6e3;color:#a32828}footer{text-align:center;font-size:12px;color:#526b61;padding:16px}a{color:var(--green)}[hidden]{display:none!important}@media(max-width:600px){main{padding:12px}.panel{padding:14px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{padding:12px}.metric strong{font-size:24px}.toolbar label{min-width:140px}}
+</style></head><body><header><div><h1>LoteSeguro V2</h1><small>Control de inventario y vencimientos por lote · Proyecto académico</small></div><button id="logout" hidden>Cerrar sesión</button></header>
+<main><section id="loginPanel" class="panel login"><h2>Iniciar sesión</h2><p class="muted">Utiliza el usuario que creaste en Supabase.</p><form id="loginForm"><label>Correo electrónico<input id="email" type="email" autocomplete="username" required></label><br><label>Contraseña<input id="password" type="password" autocomplete="current-password" required></label><br><button id="loginButton" type="submit">Ingresar</button><p id="loginMsg" class="message" role="status"></p></form></section>
+<section id="app" hidden><div class="panel"><h2>Tablero de indicadores</h2><p class="muted">Datos simulados. Los estados se calculan según la fecha de corte y la política de canje del laboratorio. Los indicadores excluyen lotes sin stock.</p><div class="toolbar"><label>Fecha de corte<select id="cut"></select></label><button class="secondary" id="refresh">Actualizar datos</button></div><p id="loadMsg" class="message" role="status"></p><div class="metrics" id="metrics"></div><p id="summary" class="muted"></p></div>
+<div class="panel"><h2>Registrar lote</h2><form id="register"><div class="fields"><label>Medicamento<select id="product" required></select></label><label>Número de lote<input id="lot" maxlength="100" required></label><label>Fecha de vencimiento<input id="expiry" type="date" required></label><label>Fecha de inventario<input id="recordDate" type="date" required></label><label>Stock (unidades)<input id="qty" type="number" min="0" max="2147483647" step="1" required></label></div><p class="muted">Se utilizará el costo del catálogo y la política del laboratorio. No se sobrescriben inventarios existentes.</p><button id="saveLot" type="submit">Guardar lote y calcular estado</button><p id="registerMsg" class="message" role="status"></p></form></div>
+<div class="panel"><h2>Inventario del corte seleccionado</h2><p class="muted">Ordenado por días restantes para vencer. Se muestran únicamente lotes con stock.</p><div class="scroll"><table><thead><tr><th>Medicamento</th><th>Lote</th><th>Laboratorio</th><th>Vencimiento</th><th>Límite de canje</th><th>Días para vencer</th><th>Stock</th><th>Estado</th></tr></thead><tbody id="inventory"></tbody></table></div></div>
+<div class="panel"><h2>Evolución mensual</h2><p class="muted">Se usa el último corte disponible de cada mes; no se suman inventarios de distintas fechas.</p><div class="scroll"><table><thead><tr><th>Corte</th><th>Lotes con stock</th><th>Riesgo de canje</th><th>Vencidos</th><th>Valor en riesgo</th><th>Canje oportuno</th></tr></thead><tbody id="history"></tbody></table></div></div></section></main><footer>LoteSeguro V2 · Laboratorio Digital II · Datos de demostración</footer>
+<script type="module">
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+const db=createClient('https://ockjvaqhllssuvraaxzv.supabase.co','sb_publishable_dWdl8egcRY2rNKwVPFPP2Q_CZmxydIT');
+const $=id=>document.getElementById(id);let rows=[],products=[],canjes=[],active=false,loadToken=0;const fmt=new Intl.NumberFormat('es-PE',{maximumFractionDigits:1,minimumFractionDigits:1});const money=new Intl.NumberFormat('es-PE',{style:'currency',currency:'PEN'});const date=d=>d?d.split('-').reverse().join('/'):'—';const pct=(n,d)=>d?fmt.format(100*n/d)+' %':'—';const today=()=>{let p=new Intl.DateTimeFormat('en',{timeZone:'America/Lima',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());let a=Object.fromEntries(p.map(x=>[x.type,x.value]));return `${a.year}-${a.month}-${a.day}`};
+function msg(id,text,err=false){$(id).textContent=text;$(id).className='message '+(err?'error':'ok')}
+function option(el,value,text){let o=document.createElement('option');o.value=value;o.textContent=text;el.append(o)}
+function cell(tr,text){let td=document.createElement('td');td.textContent=text;tr.append(td);return td}
+function stateClass(s){return s==='Vencido'?'expired':s==='Plazo de canje superado'?'late':s==='Proximo al limite de canje'?'risk':''}
+function readable(s){return s==='Proximo al limite de canje'?'Próximo al límite de canje':s}
+async function all(table,columns){let result=[];for(let start=0;;start+=500){let {data,error}=await db.from(table).select(columns).order('id').range(start,start+499);if(error)throw error;result.push(...data);if(data.length<500)return result}}
+function stats(cut){let a=rows.filter(x=>x.fecha_corte===cut&&Number(x.cantidad)>0);let r=a.filter(x=>x.estado==='Proximo al limite de canje'||x.estado==='Plazo de canje superado');let expired=a.filter(x=>x.estado==='Vencido');let total=a.reduce((s,x)=>s+Number(x.valor_inventario),0);let atRisk=[...r,...expired].reduce((s,x)=>s+Number(x.valor_inventario),0);let timely=r.filter(x=>canjes.some(c=>String(c.lote_id)===String(x.lote_id)&&c.estado!=='Pendiente'&&c.fecha_solicitud<=cut&&c.fecha_solicitud<=x.fecha_limite_canje)).length;return {a,r,expired,total,atRisk,timely}}
+function metric(title,n,d,kind,threshold){let el=document.createElement('div');el.className='metric';let h=document.createElement('h3');h.textContent=title;let value=document.createElement('strong');value.textContent=pct(n,d);let pass=d&&(kind==='min'?100*n/d>=threshold:100*n/d<=threshold);value.className=d?(pass?'good':'bad'):'';let sub=document.createElement('small');sub.textContent=(title==='Valor en riesgo'?money.format(n)+' / '+money.format(d):`${n} / ${d} lotes`);let target=document.createElement('small');target.textContent=`Umbral propuesto: ${kind==='min'?'≥':'≤'} ${threshold} % · ${d?(pass?'Cumple':'No cumple'):'Sin base de cálculo'}`;el.append(h,value,sub,target);$('metrics').append(el)}
+function render(){let cut=$('cut').value;$('metrics').replaceChildren();$('inventory').replaceChildren();$('history').replaceChildren();if(!cut)return;let s=stats(cut);metric('Lotes en riesgo de canje',s.r.length,s.a.length,'max',10);metric('Lotes vencidos',s.expired.length,s.a.length,'max',2);metric('Valor en riesgo',s.atRisk,s.total,'max',20);metric('Canje oportuno',s.timely,s.r.length,'min',70);$('summary').textContent=`Corte: ${date(cut)} · ${s.a.length} lotes con stock · ${s.r.length} lotes no vencidos en riesgo (base del indicador de canje). El canje oportuno mide solicitudes registradas hasta el corte y antes o en la fecha límite.`;for(let x of s.a.slice().sort((a,b)=>a.dias_para_vencer-b.dias_para_vencer)){let tr=document.createElement('tr');for(let val of [x.medicamento,x.numero_lote,x.laboratorio,date(x.fecha_vencimiento),date(x.fecha_limite_canje),x.dias_para_vencer,x.cantidad])cell(tr,val);let td=cell(tr,'');let badge=document.createElement('span');badge.className='state '+stateClass(x.estado);badge.textContent=readable(x.estado);td.append(badge);$('inventory').append(tr)}if(!s.a.length){let tr=document.createElement('tr');let td=cell(tr,'No hay lotes con stock para este corte.');td.colSpan=8;$('inventory').append(tr)}let months=new Map();for(let d of [...new Set(rows.map(x=>x.fecha_corte))].sort())months.set(d.slice(0,7),d);for(let d of months.values()){let m=stats(d),tr=document.createElement('tr');for(let val of [date(d),m.a.length,pct(m.r.length,m.a.length),pct(m.expired.length,m.a.length),pct(m.atRisk,m.total),pct(m.timely,m.r.length)])cell(tr,val);$('history').append(tr)}}
+async function load(preferred){let token=++loadToken;msg('loadMsg','Consultando Supabase…');$('refresh').disabled=true;try{let [a,b,c]=await Promise.all([all('v_inventario','*'),all('productos','id,nombre,codigo,activo'),all('canjes','id,lote_id,fecha_solicitud,estado')]);if(token!==loadToken||!active)return;rows=a;products=b;canjes=c;let dates=[...new Set(rows.map(x=>x.fecha_corte))].sort().reverse();let old=$('cut').value;$('cut').replaceChildren();dates.forEach(d=>option($('cut'),d,date(d)));if(dates.includes(preferred||old))$('cut').value=preferred||old;let product=$('product').value;$('product').replaceChildren();option($('product'),'','Selecciona un medicamento');products.filter(x=>x.activo).sort((a,b)=>a.nombre.localeCompare(b.nombre,'es')).forEach(x=>option($('product'),x.id,`${x.nombre} · ${x.codigo}`));if(products.some(x=>String(x.id)===product))$('product').value=product;render();msg('loadMsg',rows.length?`Conectado a Supabase · ${rows.length} registros históricos consultados.`:'No se encontraron registros. Comprueba los permisos del usuario.',!rows.length)}catch(e){if(token===loadToken)msg('loadMsg','No se pudieron consultar los datos: '+e.message,true)}finally{if(token===loadToken)$('refresh').disabled=false}}
+function session(s){let was=active;active=!!s;$('loginPanel').hidden=active;$('app').hidden=!active;$('logout').hidden=!active;if(active&&!was){$('recordDate').value=today();load()}else if(!active){loadToken++;rows=[];products=[];canjes=[];$('metrics').replaceChildren();$('inventory').replaceChildren();$('history').replaceChildren();$('cut').replaceChildren();$('product').replaceChildren();$('summary').textContent='';$('registerMsg').textContent='';$('register').reset();$('loadMsg').textContent=''}}
+$('loginForm').addEventListener('submit',async e=>{e.preventDefault();$('loginButton').disabled=true;msg('loginMsg','Iniciando sesión…');try{let {data,error}=await db.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});if(error)throw error;$('password').value='';msg('loginMsg','');session(data.session)}catch(e){msg('loginMsg','No se pudo iniciar sesión: '+e.message,true)}finally{$('loginButton').disabled=false}});
+$('logout').addEventListener('click',async()=>{let {error}=await db.auth.signOut();if(error)msg('loadMsg','No se pudo cerrar sesión: '+error.message,true);else session(null)});$('cut').addEventListener('change',render);$('refresh').addEventListener('click',()=>load());
+$('register').addEventListener('submit',async e=>{e.preventDefault();let dateCut=$('recordDate').value;let args={p_producto_id:Number($('product').value),p_numero_lote:$('lot').value.trim(),p_fecha_vencimiento:$('expiry').value,p_fecha_corte:dateCut,p_cantidad:Number($('qty').value)};if(!args.p_numero_lote){msg('registerMsg','Escribe el número de lote.',true);return}$('saveLot').disabled=true;msg('registerMsg','Guardando…');try{let {data,error}=await db.rpc('registrar_lote',args);if(error)throw error;msg('registerMsg','Lote guardado. Estado: '+readable(data));$('lot').value='';$('qty').value='';await load(dateCut)}catch(e){msg('registerMsg','No se pudo guardar el lote: '+e.message,true)}finally{$('saveLot').disabled=false}});
+db.auth.onAuthStateChange((_event,s)=>{setTimeout(()=>session(s),0)});db.auth.getSession().then(({data,error})=>{if(error)msg('loginMsg',error.message,true);else session(data.session)});
+</script></body></html>
