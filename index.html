@@ -23,6 +23,21 @@
 <section id="app" hidden><div class="panel"><h2>Tablero de indicadores farmacéuticos</h2><p class="source-note">Versión integrada de Google AI Studio · <a href="https://loteseguro-v2.ai.studio/" target="_blank" rel="noopener noreferrer">Consultar tablero original</a></p><p class="muted">Datos simulados. Los estados se calculan según la fecha de corte y la política de canje del laboratorio. Los indicadores excluyen lotes sin stock.</p><div class="toolbar"><label>Fecha de corte<select id="cut"></select></label><button class="secondary" id="refresh">Actualizar datos</button></div><p id="loadMsg" class="message" role="status"></p><div class="metrics" id="metrics"></div><p id="summary" class="muted"></p></div>
 <div class="panel"><h2>Registrar lote</h2><form id="register"><div class="fields"><label>Medicamento<select id="product" required></select></label><label>Número de lote<input id="lot" maxlength="100" required></label><label>Fecha de vencimiento<input id="expiry" type="date" required></label><label>Fecha de inventario<input id="recordDate" type="date" required></label><label>Stock (unidades)<input id="qty" type="number" min="0" max="2147483647" step="1" required></label></div><p class="muted">Se utilizará el costo del catálogo y la política del laboratorio. No se sobrescriben inventarios existentes.</p><button id="saveLot" type="submit">Guardar lote y calcular estado</button><p id="registerMsg" class="message" role="status"></p></form></div>
 <div class="panel"><h2>Inventario del corte seleccionado</h2><p class="muted">Ordenado por días restantes para vencer. Se muestran únicamente lotes con stock.</p><div class="scroll"><table><thead><tr><th>Medicamento</th><th>Lote</th><th>Laboratorio</th><th>Vencimiento</th><th>Límite de canje</th><th>Días para vencer</th><th>Stock</th><th>Estado</th></tr></thead><tbody id="inventory"></tbody></table></div></div>
+
+<div class="panel">
+  <h2>Predicción de consumo de medicamentos</h2>
+  <p class="muted">Modelo predictivo Random Forest - LoteSeguro V2</p>
+  <iframe
+    src="https://loteseguro-ml.streamlit.app/?embed=true"
+    title="Simulador predictivo LoteSeguro V2"
+    width="100%"
+    height="780"
+    style="border:0;border-radius:12px;"
+    loading="lazy">
+  </iframe>
+  <p><a href="https://loteseguro-ml.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir simulador en otra pestaña</a></p>
+</div>
+
 <div class="panel"><h2>Evolución mensual</h2><p class="muted">Se usa el último corte disponible de cada mes; no se suman inventarios de distintas fechas.</p><div class="scroll"><table><thead><tr><th>Corte</th><th>Lotes con stock</th><th>Riesgo de canje</th><th>Vencidos</th><th>Valor en riesgo</th><th>Canje oportuno</th></tr></thead><tbody id="history"></tbody></table></div></div></section></main><footer>LoteSeguro V2 · Laboratorio Digital II · Datos de demostración</footer>
 <script type="module">
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
